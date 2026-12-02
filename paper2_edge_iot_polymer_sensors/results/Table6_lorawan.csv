@@ -1,4 +1,0 @@
-Strategy,Bytes per cycle,Data per day (kB),Frames per day,Airtime (s/day),Share of day (%),Within 1% limit
-Raw streaming,6000,3375.0,67968.0,41898.74,48.49,False
-Edge features,100,56.25,1152.0,710.15,0.82,True
-Edge decision,4,2.25,576.0,119.14,0.14,True

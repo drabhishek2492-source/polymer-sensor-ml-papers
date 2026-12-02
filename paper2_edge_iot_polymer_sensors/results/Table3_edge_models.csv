@@ -1,5 +1,0 @@
-Model,Input,Days 60-120 (%),Days 120-180 (%),Days 180-240 (%)
-Logistic regression,50 features,97.9,95.9,91.2
-Random forest,50 features,98.6,96.6,98.2
-MLP,50 features,88.2,92.5,85.3
-1D-CNN,"Raw curves, 1 Hz",100.0,98.6,98.2

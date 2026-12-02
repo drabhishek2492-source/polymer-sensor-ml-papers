@@ -1,6 +1,0 @@
-Strategy,Labels needed per batch,RF acc (%),RF macro-F1,LR acc (%),LR macro-F1
-Static,None,100.0,1.0,100.0,1.0
-Unsupervised re-centring,None,100.0,1.0,100.0,1.0
-Few-shot recalibration,10 per gas,100.0,1.0,100.0,1.0
-Re-centring + few-shot,10 per gas,100.0,1.0,100.0,1.0
-Cumulative retraining,All earlier batches,100.0,1.0,100.0,1.0

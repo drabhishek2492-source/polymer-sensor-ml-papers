@@ -1,5 +1,0 @@
-split,samples,days
-train,1984,0-60
-calib,664,100-120
-test,4031,120-240
-unseen,2000,0-240
