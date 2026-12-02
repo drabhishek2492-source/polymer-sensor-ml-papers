@@ -1,0 +1,10 @@
+{
+ "cpu_power_mw": 15.0,
+ "ble_tx_mw": 25.0,
+ "lora_tx_mw": 330.0,
+ "battery_mah": 230,
+ "battery_v": 3.0,
+ "usable": 0.8,
+ "sleep_uw": 5.0,
+ "slow": 50.0
+}
